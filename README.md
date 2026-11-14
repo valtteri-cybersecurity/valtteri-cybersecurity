@@ -1,7 +1,6 @@
-
 # About Me
 
-ICT student and aspiring Software Developer based in Tampere, Finland, with a strong interest in Python development, Linux systems, cybersecurity, and networking.
+ICT student and aspiring Software Developer based in Tampere, Finland, with a strong interest in Python development, Linux systems, cybersecurity, networking, and cloud technologies.
 
 I enjoy building practical software, maintaining my own home lab, and understanding how applications, operating systems, and networks work together.
 
@@ -9,12 +8,13 @@ My long-term goal is to specialize in **secure software engineering**, combining
 
 ## Technical Skills
 
-- **Programming:** Python, Bash, C, HTML, CSS
-- **Backend & Databases:** MySQL, SQL, FastAPI, REST APIs
-- **Software Engineering:** OOP, Git, GitHub, Pytest, database migrations
+- **Programming:** Python, Bash, C, HTML, CSS, JavaScript
+- **Backend & Databases:** MySQL, SQL, FastAPI, REST APIs, Pydantic
+- **Software Engineering:** OOP, Git, GitHub, pytest, GitHub Actions CI, database migrations
 - **Linux:** Ubuntu, Debian, Bash scripting, systemd, SSH, server administration
 - **Networking:** TCP/IP, DNS, DHCP, routing, Wireshark
 - **Infrastructure:** Proxmox, OPNsense, AdGuard Home, Unbound
+- **Cloud & Serverless:** AWS Lambda, API Gateway, Amazon S3, CloudFront, CloudWatch
 - **Cybersecurity:** Security monitoring, log analysis, auditd, UFW, secure coding
 
 ## Featured Projects
@@ -32,7 +32,27 @@ Developed to collect and analyze Linux security events, firewall logs, authentic
 - Automated testing, backups, and safe upgrades
 - Linux system administration and security monitoring
 
-**Technologies:** Python, MySQL, Linux, Bash, Git, Pytest
+**Technologies:** Python, MySQL, Linux, Bash, Git, pytest
+
+### [Serverless Calculator](https://github.com/valtteri-cybersecurity/school-projects/tree/main/calculator_app)
+
+A full-stack calculator web application deployed to AWS using a serverless architecture.
+
+The application combines a Python REST API with a responsive browser-based frontend and managed AWS cloud services.
+
+**Key features:**
+- Addition, subtraction, multiplication, and division
+- FastAPI REST API with Pydantic input validation
+- AWS Lambda backend using Mangum
+- Amazon API Gateway for HTTPS API requests
+- Private Amazon S3 storage and CloudFront frontend delivery
+- Automated unit and API testing using pytest
+- Continuous integration using GitHub Actions
+- Error handling and cross-origin communication using CORS
+
+The application is operational on AWS. Automated deployment using GitHub Actions CD is planned as a future improvement.
+
+**Technologies:** Python, FastAPI, Pydantic, Mangum, HTML, CSS, JavaScript, pytest, AWS Lambda, API Gateway, Amazon S3, CloudFront, GitHub Actions
 
 ### [CareLog](https://github.com/valtteri-cybersecurity/CareLog)
 
@@ -63,7 +83,7 @@ The project focuses on object-oriented programming, repository architecture, dat
 
 REST API development is planned as a future stage.
 
-**Technologies:** Python, MySQL, OOP, PyMySQL, Pytest
+**Technologies:** Python, MySQL, OOP, PyMySQL, pytest
 
 ### [Login System](https://github.com/valtteri-cybersecurity/login_system)
 
@@ -101,6 +121,8 @@ Information and Communications Technology, 2026–present
 - Developing reliable and secure Python applications
 - Strengthening backend development and database design skills
 - Improving automated testing and software architecture
+- Building and deploying serverless applications on AWS
+- Learning CI/CD automation using GitHub Actions
 - Developing MySQL-SIEM as a Linux security monitoring platform
 - Deepening Linux, networking, and cybersecurity knowledge
 
