@@ -12,7 +12,7 @@ My long-term goal is to specialize in **Security Software Engineering**, combini
 
 | Area | Technologies and Skills |
 |---|---|
-| Programming | Python, Bash, C, HTML, CSS, JavaScript |
+| Programming | Python, Bash, C, HTML, CSS |
 | Backend Development | FastAPI, REST APIs, Pydantic, layered architecture |
 | Databases | PostgreSQL, MySQL, SQL, database migrations, transactions |
 | Software Engineering | OOP, Git, GitHub, modular architecture, code reviews |
@@ -22,7 +22,7 @@ My long-term goal is to specialize in **Security Software Engineering**, combini
 | Networking | TCP/IP, DNS, DHCP, routing, network diagnostics, Wireshark |
 | Infrastructure | Proxmox, KVM/QEMU, OPNsense, AdGuard Home, Unbound |
 | Cloud & Serverless | AWS Lambda, API Gateway, Amazon S3, CloudFront, CloudWatch |
-| Cybersecurity | Secure coding, RBAC, least privilege, input validation, security monitoring, system hardening, log analysis |
+| Cybersecurity | Secure coding, least privilege, input validation, security monitoring, system hardening, log analysis |
 
 ## Featured Projects
 
