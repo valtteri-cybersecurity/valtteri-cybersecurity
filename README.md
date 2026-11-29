@@ -1,130 +1,173 @@
 # About Me
 
-ICT student and aspiring Software Developer based in Tampere, Finland, with a strong interest in Python development, Linux systems, cybersecurity, networking, and cloud technologies.
+Software Developer Student  based in Tampere, Finland.
 
-I enjoy building practical software, maintaining my own home lab, and understanding how applications, operating systems, and networks work together.
+My interests include secure software development, Python backend engineering, Linux systems, cybersecurity, networking, and cloud infrastructure.
 
-My long-term goal is to specialize in **secure software engineering**, combining software development with security-focused system design.
+I build practical software with an emphasis on security, reliability, maintainability, and automated testing. I also maintain a personal cybersecurity lab for hands-on experimentation with Linux, networking, virtualization, and infrastructure.
+
+My long-term goal is to specialize in **Security Software Engineering**, combining software development with security-focused architecture and system design.
 
 ## Technical Skills
 
-- **Programming:** Python, Bash, C, HTML, CSS, JavaScript
-- **Backend & Databases:** MySQL, SQL, FastAPI, REST APIs, Pydantic
-- **Software Engineering:** OOP, Git, GitHub, pytest, GitHub Actions CI, database migrations
-- **Linux:** Ubuntu, Debian, Bash scripting, systemd, SSH, server administration
-- **Networking:** TCP/IP, DNS, DHCP, routing, Wireshark
-- **Infrastructure:** Proxmox, OPNsense, AdGuard Home, Unbound
-- **Cloud & Serverless:** AWS Lambda, API Gateway, Amazon S3, CloudFront, CloudWatch
-- **Cybersecurity:** Security monitoring, log analysis, auditd, UFW, secure coding
+| Area | Technologies and Skills |
+|---|---|
+| Programming | Python, Bash, C, HTML, CSS, JavaScript |
+| Backend Development | FastAPI, REST APIs, Pydantic, layered architecture |
+| Databases | PostgreSQL, MySQL, SQL, database migrations, transactions |
+| Software Engineering | OOP, Git, GitHub, modular architecture, code reviews |
+| Testing & Quality | pytest, unit testing, integration testing, regression testing, code coverage |
+| DevOps | Docker, Docker Compose, Dockerfiles, GitHub Actions, CI/CD fundamentals |
+| Linux | Ubuntu, Debian, Linux Mint, Bash, systemd, SSH, server administration |
+| Networking | TCP/IP, DNS, DHCP, routing, network diagnostics, Wireshark |
+| Infrastructure | Proxmox, KVM/QEMU, OPNsense, AdGuard Home, Unbound |
+| Cloud & Serverless | AWS Lambda, API Gateway, Amazon S3, CloudFront, CloudWatch |
+| Cybersecurity | Secure coding, RBAC, least privilege, input validation, security monitoring, system hardening, log analysis |
 
 ## Featured Projects
 
-### [MySQL-SIEM](https://github.com/valtteri-cybersecurity/mysql_siem)
+### [CareLog](https://github.com/valtteri-cybersecurity/CareLog)
 
-A Python and MySQL-based Linux security monitoring project.
+A security-focused business application for managing clients, work planning, visits, mileage, expenses, and reporting for a small home assistance business.
 
-Developed to collect and analyze Linux security events, firewall logs, authentication activity, and system metrics.
+Developed as part of my software development internship.
 
 **Key areas:**
+
+- Layered backend architecture
+- PostgreSQL database design and migrations
+- Role-based access control and record ownership
+- Least-privilege database permissions
+- Transaction management and concurrency protection
+- Audit trails and change history
+- Automated unit and integration testing
+
+**Technologies:** Python, PostgreSQL, Psycopg, Docker, pytest, GitHub Actions
+
+**Status:** Database and service layers implemented and tested. Authentication, FastAPI integration, reporting, and graphical user interface are upcoming development stages.
+
+### [Network Diagnostic Tool](https://github.com/valtteri-cybersecurity/Network-Diagnostic-Tool)
+
+A security-focused Linux network diagnostics and troubleshooting application designed to collect and analyze network observations.
+
+**Key areas:**
+
+- Network connectivity, ICMP and DNS diagnostics
+- Network interfaces, routing, and socket inspection
+- Local IP and DNS configuration
+- Structured diagnostic snapshots and JSON export
+- Evidence-based diagnostic analysis
+- Hardened system command execution
+- Strict input validation and resource limits
+- Automated architecture and security testing
+
+**Technologies:** Python, Linux, TCP/IP, DNS, Docker, pytest, GitHub Actions
+
+**Status:** Diagnostic collection engine implemented. Analysis engine under active development, with a graphical user interface planned.
+
+### [MySQL-SIEM](https://github.com/valtteri-cybersecurity/mysql_siem)
+
+A Python-based Linux security monitoring and event analysis project.
+
+**Key areas:**
+
 - Security event collection and analysis
-- SSH brute-force and port scan detection
-- MySQL database architecture and migrations
-- Automated testing, backups, and safe upgrades
-- Linux system administration and security monitoring
+- SSH authentication monitoring
+- Brute-force and port scan detection
+- Firewall and system log analysis
+- Database migrations and backup procedures
+- Linux security monitoring
 
 **Technologies:** Python, MySQL, Linux, Bash, Git, pytest
 
 ### [Serverless Calculator](https://github.com/valtteri-cybersecurity/school-projects/tree/main/calculator_app)
 
-A full-stack calculator web application deployed to AWS using a serverless architecture.
+A full-stack web application deployed on AWS using a serverless architecture.
 
-The application combines a Python REST API with a responsive browser-based frontend and managed AWS cloud services.
+**Key areas:**
 
-**Key features:**
-- Addition, subtraction, multiplication, and division
-- FastAPI REST API with Pydantic input validation
-- AWS Lambda backend using Mangum
-- Amazon API Gateway for HTTPS API requests
-- Private Amazon S3 storage and CloudFront frontend delivery
-- Automated unit and API testing using pytest
+- FastAPI REST API
+- Pydantic input validation
+- Serverless backend using AWS Lambda and Mangum
+- HTTPS API communication through API Gateway
+- Private Amazon S3 storage and CloudFront delivery
+- Automated unit and API testing
 - Continuous integration using GitHub Actions
-- Error handling and cross-origin communication using CORS
 
-The application is operational on AWS. Automated deployment using GitHub Actions CD is planned as a future improvement.
+**Technologies:** Python, FastAPI, Pydantic, Mangum, HTML, CSS, JavaScript, AWS, pytest, GitHub Actions
 
-**Technologies:** Python, FastAPI, Pydantic, Mangum, HTML, CSS, JavaScript, pytest, AWS Lambda, API Gateway, Amazon S3, CloudFront, GitHub Actions
-
-### [CareLog](https://github.com/valtteri-cybersecurity/CareLog)
-
-An application project designed to simplify work planning, visit tracking, and reporting.
-
-The project focuses on practical application development, backend architecture, and database integration.
-
-**Technologies:** Python, FastAPI, MySQL
-
-### [Network Diagnostic Tool](https://github.com/valtteri-cybersecurity/Network-Diagnostic-Tool)
-
-A Python command-line application for Linux network diagnostics and troubleshooting.
-
-Features include:
-- Network connectivity testing
-- DNS diagnostics
-- Network interface information
-- Routing and socket inspection
-- Network performance measurements
-
-**Technologies:** Python, Linux, TCP/IP, DNS
-
-### [Library Management App](https://github.com/valtteri-cybersecurity/school-projects/tree/main/library_management_app)
-
-A Python and MySQL-based library management application developed as part of my software development studies.
-
-The project focuses on object-oriented programming, repository architecture, database migrations, and automated testing.
-
-REST API development is planned as a future stage.
-
-**Technologies:** Python, MySQL, OOP, PyMySQL, pytest
+**Status:** Operational on AWS. Automated deployment is planned as a future improvement.
 
 ### [Login System](https://github.com/valtteri-cybersecurity/login_system)
 
-A backend development learning project focused on user authentication, password hashing, and database integration.
+A security-focused backend development project exploring user authentication, password security, and database integration.
+
+**Key areas:**
+
+- User authentication
+- Secure password hashing
+- Backend architecture
+- Database integration
+- Secure coding practices
 
 **Technologies:** Python, FastAPI, MySQL
 
+**Status:** Educational project focused on authentication and backend security.
+
 ## Home Cybersecurity Lab
 
-I maintain a personal lab environment for practicing Linux administration, networking, virtualization, and cybersecurity.
+I maintain a personal laboratory environment for developing, testing, and securing software and infrastructure.
 
-My lab experience includes:
+| Area | Technologies |
+|---|---|
+| Linux Infrastructure | Debian, Ubuntu, Linux Mint |
+| Virtualization | Proxmox, KVM/QEMU |
+| Containerization | Docker, Docker Compose |
+| Network Security | OPNsense, firewall rules, network segmentation |
+| DNS Infrastructure | AdGuard Home, Unbound |
+| Network Analysis | Wireshark, Linux networking tools |
+| System Security | SSH, UFW, auditd, system hardening |
+| Server Administration | systemd, Bash, service management, automation |
 
-- **Proxmox:** Virtual machines and Linux test environments
-- **OPNsense:** Firewall configuration and network security
-- **AdGuard Home + Unbound:** Self-hosted DNS infrastructure
-- **Wireshark:** Packet capture and network traffic analysis
-- **Linux Servers:** Ubuntu, Debian, SSH, system services, and automation
+The laboratory provides a practical environment for software development, infrastructure experiments, Linux administration, and cybersecurity training.
 
-The lab provides a practical environment for developing and testing my software projects.
+## Engineering Principles
+
+- Security by design
+- Principle of least privilege
+- Separation of concerns
+- Defense in depth
+- Clear and maintainable code
+- Automated testing and regression prevention
+- Evidence-based problem solving
+- Continuous learning and improvement
 
 ## Education & Training
 
-**Software Developer Student**  
+**Vocational Qualification in Information and Communications Technology – Software Developer**
+
 Tredu – Tampere Vocational College  
-Information and Communications Technology, 2026–present
+Vocational Education and Training (VET)  
+2026–Present
 
 **Completed Cisco Networking Academy courses:**
+
 - Introduction to Cybersecurity
 - Linux Essentials
 - IT Customer Support Basics
 
 ## Current Focus
 
-- Developing reliable and secure Python applications
-- Strengthening backend development and database design skills
-- Improving automated testing and software architecture
-- Building and deploying serverless applications on AWS
-- Learning CI/CD automation using GitHub Actions
-- Developing MySQL-SIEM as a Linux security monitoring platform
-- Deepening Linux, networking, and cybersecurity knowledge
+- Security Software Engineering
+- Secure Python backend development
+- FastAPI and REST API architecture
+- PostgreSQL security and database design
+- Authentication and authorization
+- Docker and containerized development environments
+- AWS and serverless architecture
+- Automated testing and CI/CD
+- Linux security and network diagnostics
+- Secure software architecture and system design
 
 ---
 
