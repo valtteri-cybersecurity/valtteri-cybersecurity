@@ -26,25 +26,23 @@ My long-term goal is to specialize in **Security Software Engineering**, combini
 
 ## Featured Projects
 
-### [CareLog](https://github.com/valtteri-cybersecurity/CareLog)
+### Sujuvast 1.0
 
-A security-focused business application for managing clients, work planning, visits, mileage, expenses, and reporting for a small home assistance business.
+A security-focused business management application for home assistance and small service businesses. Sujuvast supports client management, service planning, visit tracking, working time, mileage, expenses, receipts, and reporting.
 
 Developed as part of my software development internship.
 
 **Key areas:**
 
-- Layered backend architecture
-- PostgreSQL database design and migrations
-- Role-based access control and record ownership
-- Least-privilege database permissions
-- Transaction management and concurrency protection
-- Audit trails and change history
-- Automated unit and integration testing
+- Full-stack software development
+- Secure authentication and role-based access control
+- Database security and transaction integrity
+- AWS serverless infrastructure
+- Automated testing and CI/CD
 
-**Technologies:** Python, PostgreSQL, Psycopg, Docker, pytest, GitHub Actions
+**Technologies:** Python, FastAPI, React, TypeScript, PostgreSQL, Amazon Aurora DSQL, AWS Lambda, API Gateway, CloudFront, Amazon S3, pytest, GitHub Actions
 
-**Status:** Database and service layers implemented and tested. Authentication, FastAPI integration, reporting, and graphical user interface are upcoming development stages.
+**Status:** Sujuvast 1.0 has reached its initial production release. I am planning a commercial version, so the source repository is private.
 
 ### [Network Diagnostic Tool](https://github.com/valtteri-cybersecurity/Network-Diagnostic-Tool)
 
